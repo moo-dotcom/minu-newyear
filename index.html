@@ -175,7 +175,7 @@ let tapped=false;
 function tapEnv(){
  if(tapped)return;tapped=true;startMusic();burst();
  document.getElementById('envWrap').classList.add('up');document.querySelector('.env').classList.add('open');
- const msg="عمري في يوم ما كنت أتوقع إن ببجي ممكن تهديني شخص زي كده بالظبط";
+ const msg="عمري في يوم ما كنت أتوقع إن ببجي ممكن تهديني شخص زيك كده 🤍";
  const el=document.getElementById('type');let i=0;
  setTimeout(()=>{const t=setInterval(()=>{el.textContent=msg.slice(0,++i);
    if(i>=msg.length){clearInterval(t);document.getElementById('pwBox').classList.add('show')}},55)},650);
